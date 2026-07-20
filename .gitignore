@@ -1,0 +1,22 @@
+# Entornos virtuales
+venv/
+experiments/
+env/
+context/
+extras/
+.env
+
+# Archivos de Python compilados
+__pycache__/
+*.pyc
+*.pyo
+
+# Base de datos vectorial
+data/chroma_db/
+
+# Datos que no deberían subirse (opcional, si los PDFs son pesados)
+data/raw/
+data/processed/
+
+# Cuadernos de Jupyter
+.ipynb_checkpoints/
